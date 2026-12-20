@@ -1,16 +1,25 @@
-<img align="right" width="240" src="docs/screenshot.png" alt="QR Keep home screen with a saved QR code named OFFICE">
+<table>
+<tr>
+<td valign="top">
 
-# QR Keep
+<h1>QR Keep</h1>
 
-A simple app for keeping temporary QR codes in everyday life.
+<p>A simple app for keeping temporary QR codes in everyday life.</p>
 
-Often when entering or leaving places or using automated services, you receive a temporary QR code on paper. If you need to use it often, you have to take it in and out of your pocket many times, and eventually it gets lost.
+<p>Often when entering or leaving places or using automated services, you receive a temporary QR code on paper. If you need to use it often, you have to take it in and out of your pocket many times, and eventually it gets lost.</p>
 
-This app is simple: scan -> OCR text to name the record -> keep it safe.
+<p>This app is simple: scan -&gt; OCR text to name the record -&gt; keep it safe.</p>
 
-QR Keep is local-only: it has no `INTERNET` permission, and all QR data, photos, and OCR processing stay on the device.
+<p>QR Keep is local-only: it has no <code>INTERNET</code> permission, and all QR data, photos, and OCR processing stay on the device.</p>
 
-<br clear="right">
+</td>
+<td valign="top" align="right" width="240">
+
+<img src="docs/screenshot.png" width="240" alt="QR Keep home screen with a saved QR code named OFFICE">
+
+</td>
+</tr>
+</table>
 
 ## Stack
 
