@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F4F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#151513</color>
+    <color name="text_secondary">#6E6E68</color>
+    <color name="text_tertiary">#A1A19A</color>
+    <color name="accent">#161614</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="icon">#686862</color>
+    <color name="card_stroke">#ECECE7</color>
+    <color name="danger">#C93A31</color>
+    <color name="dialog_bg">#FFFFFF</color>
+    <color name="input_bg">#F2F2EE</color>
+    <color name="input_stroke">#E4E4DE</color>
+    <color name="thumb_bg">#FFFFFF</color>
+    <color name="qr_border">#E7E7E1</color>
+
+    <color name="show_bg">#FFFFFF</color>
+    <color name="show_ink">#121211</color>
+    <color name="show_name">#2C2C28</color>
+    <color name="show_sub">#8E8E87</color>
+    <color name="show_control_bg">#F0F0EC</color>
+
+    <color name="icon_background">#FFFFFF</color>
+    <color name="camera_bg">#0D0D0C</color>
+</resources>

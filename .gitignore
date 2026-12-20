@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.idsig
+*.aab
+*.gray.gz
+.kotlin/
+dist/
+__pycache__/
+*.pyc

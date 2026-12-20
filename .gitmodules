@@ -1,0 +1,9 @@
+[submodule "third_party/pp-OCRv5-6-ncnn"]
+	path = third_party/pp-OCRv5-6-ncnn
+	url = https://huggingface.co/qefro/pp-OCRv5-6-ncnn
+[submodule "third_party/PaddleOCR-ncnn-CPP"]
+	path = third_party/PaddleOCR-ncnn-CPP
+	url = https://github.com/Avafly/PaddleOCR-ncnn-CPP.git
+[submodule "third_party/ncnn"]
+	path = third_party/ncnn
+	url = https://github.com/Tencent/ncnn.git

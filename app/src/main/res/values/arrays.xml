@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="third_party_names">
+        <item>qefro/pp-OCRv5-6-ncnn</item>
+        <item>Avafly/PaddleOCR-ncnn-CPP</item>
+        <item>Tencent/ncnn</item>
+        <item>PaddleOCR models</item>
+        <item>ZXing Core</item>
+    </string-array>
+    <string-array name="third_party_versions">
+        <item>aa770c1e</item>
+        <item>v0.3.0 (3acc80ad)</item>
+        <item>20261020 (7e36d25c)</item>
+        <item>PP-OCRv5 mobile / PP-OCRv6 tiny</item>
+        <item>3.5.4</item>
+    </string-array>
+    <string-array name="third_party_licenses">
+        <item>Apache-2.0</item>
+        <item>MIT</item>
+        <item>BSD-3-Clause</item>
+        <item>Apache-2.0</item>
+        <item>Apache-2.0</item>
+    </string-array>
+</resources>
